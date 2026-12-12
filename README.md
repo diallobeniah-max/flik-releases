@@ -70,6 +70,31 @@
 
 ---
 
+## Mobile &amp; Touch Experience
+
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <img src="assets/flik-mobile-floating-dark.png" alt="Flik Mobile Floating Dark" width="100%" /><br/>
+      <sub><strong>Floating Islands (Dark)</strong> — Rounded floating top bar, stage, playback bar, draggable sheet, and pill dock.</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="assets/flik-mobile-floating-light.png" alt="Flik Mobile Floating Light" width="100%" /><br/>
+      <sub><strong>Floating Islands (Light)</strong> — Crisp light surfaces with compact Offset, Easing &amp; Rotation chips.</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="assets/flik-mobile-library-dark.png" alt="Flik Mobile Power Library" width="100%" /><br/>
+      <sub><strong>Mobile Power Library</strong> — Slim header, yellow Done pill, 1-tap Demo/My Media switch, and batched 16-card loading.</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="assets/flik-mobile-cinema-dark.png" alt="Flik Mobile Fullscreen Cinema Stage" width="100%" /><br/>
+      <sub><strong>Cinema Stage Preview</strong> — Full-bleed live preview, Quick Media Strip, and thumb-friendly workspace CTA.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## What's New in v1.1.1
 
 - **Fast Preview Proxies:** Switch playback quality right from the timeline (`Auto`, `1/4`, `1/2`, `Full`) for smooth scrubbing with heavy 4K photos &amp; videos — exports always use your original full-resolution files.
